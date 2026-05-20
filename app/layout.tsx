@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Tech Quiz Brasil 🚀 Jogo de Tecnologia Infantil",
-  description: "Um divertido jogo infantil com tema Frutiger Aero para testar seus conhecimentos em tecnologia e computadores com o mascote Lalo!",
+  title: "Tech Quiz Brasil",
+  description:
+    "Teste seus conhecimentos em tecnologia e computadores com o mascote Lalo!",
 };
 
 export default function RootLayout({
